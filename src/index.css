@@ -1,0 +1,89 @@
+@import url("https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Mono:ital,wght@0,200..800;1,200..800&family=Cairo:wght@200..1000&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+* {
+	font-family: 'Cairo';
+}
+html {
+	direction: rtl;
+	background: url("./images/image2.png");
+	background-size: cover;
+	background-position: center;
+	min-height: 100vh;
+	align-items: center;
+}
+.sec1 {
+	background: url("./images/Egypt_image.png");
+	background-size: cover;
+	background-position: center;
+	min-height: 100vh;
+	align-items: center;
+}
+
+h1 {
+	text-align: center;
+}
+
+.blur {
+	padding: 2rem;
+
+	background: rgba(145, 145, 145, 0.306);
+	padding: 30px, 25px;
+	backdrop-filter: blur(10px);
+	border-radius: 10px;
+	border: 1px solid #d7d7d74e;
+}
+
+.sec2 {
+	background: url("./images/img.png");
+	background-size: cover;
+	background-position: center;
+	min-height: 100vh;
+	align-items: center;
+	display: flex;
+}
+
+.pyramids {
+	padding: 2rem;
+	background: rgba(145, 145, 145, 0.306);
+	padding: 30px, 25px;
+	backdrop-filter: blur(10px);
+	border-radius: 10px;
+	border: 1px solid #d7d7d74e;
+	
+}
+
+.apo_hol{
+	padding: 2rem;
+	background: rgba(145, 145, 145, 0.306);
+	padding: 30px, 25px;
+	backdrop-filter: blur(10px);
+	border-radius: 10px;
+	border: 1px solid #d7d7d74e;
+	
+}
+
+.f{
+	text-align: center;
+}
+
+.apo_sem{
+	padding: 2rem;
+	background: rgba(145, 145, 145, 0.306);
+	padding: 30px, 25px;
+	backdrop-filter: blur(10px);
+	border-radius: 10px;
+	border: 1px solid #d7d7d74e;
+}
+.tot{
+	padding: 2rem;
+	background: rgba(145, 145, 145, 0.306);
+	padding: 30px, 25px;
+	backdrop-filter: blur(10px);
+	border-radius: 10px;
+	border: 1px solid #d7d7d74e;
+}
+
+img{
+	direction: ltr;
+	width: 200px;
+	
+}
